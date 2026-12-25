@@ -1,0 +1,177 @@
+/* print.css - Recreated Adjustable Print Styles for StockSense Bills, Invoices & Reports */
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    box-sizing: border-box !important;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 9.5pt !important;
+    line-height: 1.38 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hide UI Chrome & Interactive Controls */
+  .app-sidebar,
+  .app-topbar,
+  .sidebar-overlay,
+  .no-print,
+  .export-adjust-bar,
+  .btn,
+  .filter-bar,
+  .flash-container,
+  .modal-backdrop,
+  .is-hidden-col {
+    display: none !important;
+  }
+
+  .print-only-header {
+    display: block !important;
+    margin-bottom: 12pt !important;
+    padding-bottom: 8pt !important;
+    border-bottom: 1.5pt solid #cbd5e1 !important;
+  }
+
+  .app-wrapper,
+  .app-main,
+  .content-body {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .invoice-container {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .invoice-container.paper-thermal {
+    max-width: 74mm !important;
+    font-size: 8pt !important;
+  }
+
+  .invoice-header {
+    margin-bottom: 12pt !important;
+    padding-bottom: 8pt !important;
+    border-bottom: 1.5pt solid #cbd5e1 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .invoice-parties {
+    margin-bottom: 12pt !important;
+    gap: 14pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Cards & KPI Metrics */
+  .card {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    margin-bottom: 10pt !important;
+    break-inside: auto;
+  }
+
+  .metrics-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)) !important;
+    gap: 8pt !important;
+    margin-bottom: 10pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .metric-card {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    padding: 7pt 9pt !important;
+  }
+
+  /* Tables: Never clip horizontally, repeat headers on multi-page print */
+  .table-responsive {
+    overflow: visible !important;
+    width: 100% !important;
+  }
+
+  .table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    table-layout: auto !important;
+    font-size: 8.5pt !important;
+  }
+
+  .table thead {
+    display: table-header-group !important;
+  }
+
+  .table tfoot {
+    display: table-footer-group !important;
+  }
+
+  .table tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .table th {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-weight: 700 !important;
+    border-bottom: 1.5pt solid #94a3b8 !important;
+    padding: 5pt 6pt !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+
+  .table td {
+    padding: 5pt 6pt !important;
+    border-bottom: 0.75pt solid #e2e8f0 !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    vertical-align: top !important;
+  }
+
+  /* Compact density adjustments */
+  body.print-compact .table th,
+  body.print-compact .table td,
+  .invoice-container.density-compact .table th,
+  .invoice-container.density-compact .table td {
+    padding: 3pt 4.5pt !important;
+    font-size: 8pt !important;
+  }
+
+  .summary-row,
+  .signatures-row,
+  .invoice-footer-note {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .badge {
+    border: 0.75pt solid #cbd5e1 !important;
+    padding: 1.5pt 5pt !important;
+    font-size: 7.5pt !important;
+  }
+
+  a {
+    text-decoration: none !important;
+    color: inherit !important;
+  }
+}
